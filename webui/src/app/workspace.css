@@ -1,0 +1,80 @@
+.management-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  block-size: 100%;
+  isolation: isolate;
+}
+.management-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--md-sys-spacing-4);
+  padding-inline: var(--md-sys-spacing-12);
+  border-block-end: 1px solid var(--md-sys-color-outline-variant);
+}
+.management-header-actions {
+  display: flex;
+  align-items: center;
+}
+.management-workbench {
+  display: flex;
+  min-block-size: 0;
+}
+.workspace-scroll {
+  flex: 1;
+  min-inline-size: 0;
+  overflow: auto;
+}
+.workspace-frame {
+  display: grid;
+  gap: var(--md-sys-spacing-24);
+  padding: var(--md-sys-spacing-16);
+  align-content: start;
+}
+.workspace-frame--chat {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  block-size: 100%;
+  padding: 0;
+}
+.workspace-frame--chat > .webchat-workspace {
+  flex: 1;
+  min-block-size: 0;
+}
+.workspace-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--md-sys-spacing-8);
+}
+.workspace-heading:empty {
+  display: none;
+}
+.workspace-heading :is(h1, h2) {
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+.management-bottom {
+  padding-block-end: env(safe-area-inset-bottom);
+  background: var(--md-sys-color-surface-container);
+}
+@media (min-width: 600px) {
+  .workspace-frame:not(.workspace-frame--chat) {
+    padding: var(--md-sys-spacing-24);
+  }
+}
+@media (min-width: 1200px) {
+  .workspace-frame:not(.workspace-frame--chat) {
+    padding: var(--md-sys-spacing-32);
+  }
+}
+@media (min-width: 1600px) {
+  .workspace-frame:not(.workspace-frame--chat) {
+    max-inline-size: 80rem;
+    margin-inline: auto;
+  }
+}

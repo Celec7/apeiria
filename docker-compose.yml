@@ -1,0 +1,13 @@
+services:
+  apeiria:
+    image: apeiria:local
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      TZ: Asia/Shanghai
+    volumes:
+      - ${APEIRIA_DATA_DIR:-./data}:/app/data
+      - ${APEIRIA_EXTENSIONS_DIR:-./.apeiria}:/app/.apeiria
+      - ${APEIRIA_PLUGINS_DIR:-./plugins}:/app/plugins
+    restart: unless-stopped

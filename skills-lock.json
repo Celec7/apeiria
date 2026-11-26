@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "yam3x": {
+      "source": "Celec7/yam3x",
+      "commit": "61e99817bc38ac850b988cc89b5ceab40aff9b5d",
+      "sourceType": "github",
+      "skillPath": "skills/yam3x/SKILL.md",
+      "computedHash": "8a1bf4ae646a99cb5eed88e1c1db765796156246c1256fa0ddc2df1bba217dad"
+    },
+    "yam3x-upgrade": {
+      "source": "Celec7/yam3x",
+      "commit": "61e99817bc38ac850b988cc89b5ceab40aff9b5d",
+      "sourceType": "github",
+      "skillPath": "skills/yam3x-upgrade/SKILL.md",
+      "computedHash": "13576fc07695aa769f901d0ff79ea0442a5194c26da35d9e8938aa718f79afb9"
+    }
+  }
+}

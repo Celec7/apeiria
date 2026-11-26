@@ -1,0 +1,7 @@
+node_modules/
+dist/
+pnpm-lock.yaml
+src/components/yam3x/
+src/lib/yam3x/
+src/styles/yam3x-*.css
+src/yam3x.css

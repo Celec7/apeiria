@@ -1,0 +1,1769 @@
+{
+  "schemaVersion": 1,
+  "package": "@celec7/yam3x",
+  "registry": "yam3x",
+  "components": {
+    "autocomplete": {
+      "entry": "src/components/yam3x/autocomplete/index.ts"
+    },
+    "button": {
+      "entry": "src/components/yam3x/button/index.ts"
+    },
+    "card": {
+      "entry": "src/components/yam3x/card/index.ts"
+    },
+    "checkbox": {
+      "entry": "src/components/yam3x/checkbox/index.ts"
+    },
+    "chips": {
+      "entry": "src/components/yam3x/chips/index.ts"
+    },
+    "data-table": {
+      "entry": "src/components/yam3x/data-table/index.ts"
+    },
+    "date-picker": {
+      "entry": "src/components/yam3x/date-picker/index.ts"
+    },
+    "descriptions": {
+      "entry": "src/components/yam3x/descriptions/index.ts"
+    },
+    "dialog": {
+      "entry": "src/components/yam3x/dialog/index.ts"
+    },
+    "empty-state": {
+      "entry": "src/components/yam3x/empty-state/index.ts"
+    },
+    "form-field": {
+      "entry": "src/components/yam3x/form-field/index.ts"
+    },
+    "heading": {
+      "entry": "src/components/yam3x/heading/index.ts"
+    },
+    "icon": {
+      "entry": "src/components/yam3x/icon/index.ts"
+    },
+    "icon-button": {
+      "entry": "src/components/yam3x/icon-button/index.ts"
+    },
+    "inline-message": {
+      "entry": "src/components/yam3x/inline-message/index.ts"
+    },
+    "list": {
+      "entry": "src/components/yam3x/list/index.ts"
+    },
+    "loading-indicator": {
+      "entry": "src/components/yam3x/loading-indicator/index.ts"
+    },
+    "localization": {
+      "entry": "src/components/yam3x/localization/index.ts"
+    },
+    "menu": {
+      "entry": "src/components/yam3x/menu/index.ts"
+    },
+    "navigation-bar": {
+      "entry": "src/components/yam3x/navigation-bar/index.ts"
+    },
+    "navigation-rail": {
+      "entry": "src/components/yam3x/navigation-rail/index.ts"
+    },
+    "option": {
+      "entry": "src/components/yam3x/option/index.ts"
+    },
+    "progress-indicator": {
+      "entry": "src/components/yam3x/progress-indicator/index.ts"
+    },
+    "radio-group": {
+      "entry": "src/components/yam3x/radio-group/index.ts"
+    },
+    "select": {
+      "entry": "src/components/yam3x/select/index.ts"
+    },
+    "split-pane": {
+      "entry": "src/components/yam3x/split-pane/index.ts"
+    },
+    "switch": {
+      "entry": "src/components/yam3x/switch/index.ts"
+    },
+    "tabs": {
+      "entry": "src/components/yam3x/tabs/index.ts"
+    },
+    "toolbar": {
+      "entry": "src/components/yam3x/toolbar/index.ts"
+    },
+    "tooltip": {
+      "entry": "src/components/yam3x/tooltip/index.ts"
+    }
+  },
+  "files": {
+    "src/components/yam3x/AGENTS.md": {
+      "source": "foundations/AGENTS.md",
+      "version": "0.7.0",
+      "integrity": "sha256-Txp1b1k8wmk6VrfzMFUqkxFfR8OBbS6S6L3xQrcB/5o=",
+      "core": true
+    },
+    "src/components/yam3x/_shared/focus-trap.ts": {
+      "source": "components/_shared/focus-trap.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-zlhzscELmrbRLZk4Xo42ZK8Ijs8w5w30xolKRiGVLTY=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/_shared/form-control.ts": {
+      "source": "components/_shared/form-control.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-QBy6ypOgL5QDfgUYAJEyzNaX3ortP+YlIOy1vR3dERI=",
+      "components": [
+        "data-table",
+        "form-field"
+      ]
+    },
+    "src/components/yam3x/_shared/overlay-layer.ts": {
+      "source": "components/_shared/overlay-layer.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-oklTfpXbYhzrdh2KdRbd/abwVC91j5EHbZVYMfbuTi4=",
+      "components": [
+        "autocomplete",
+        "data-table",
+        "date-picker",
+        "dialog",
+        "inline-message",
+        "list",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tooltip"
+      ]
+    },
+    "src/components/yam3x/_shared/ripple.ts": {
+      "source": "components/_shared/ripple.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-6vUEIqFCD5G5uB0MoB8KVsiLhMw38CT0+K3+ktMtHO4=",
+      "components": [
+        "autocomplete",
+        "button",
+        "card",
+        "checkbox",
+        "chips",
+        "data-table",
+        "icon-button",
+        "inline-message",
+        "list",
+        "menu",
+        "navigation-bar",
+        "navigation-rail",
+        "option",
+        "radio-group",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/_shared/select-option.context.ts": {
+      "source": "components/_shared/select-option.context.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-03qPxQew/hgbABDtFlieJksf4osFXmCKsAT4+ChhbmA=",
+      "components": [
+        "data-table",
+        "option",
+        "select"
+      ]
+    },
+    "src/components/yam3x/_shared/use-virtual-list.ts": {
+      "source": "components/_shared/use-virtual-list.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-CLpSX/mLZVhQTayeAuD0E5Dlga/2vCD2HrqZ4LVUW9o=",
+      "components": [
+        "autocomplete",
+        "data-table",
+        "select"
+      ]
+    },
+    "src/components/yam3x/autocomplete/autocomplete.types.ts": {
+      "source": "components/autocomplete/autocomplete.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-u1cTOcuV5czBTOAREQoiAlAJFW52nRA6ZJ3iPIlMMyU=",
+      "components": [
+        "autocomplete"
+      ]
+    },
+    "src/components/yam3x/autocomplete/autocomplete.vue": {
+      "source": "components/autocomplete/autocomplete.vue",
+      "version": "0.7.0",
+      "integrity": "sha256-O80rpOI7u4hqP8R+odyqqItdfeizX5IHSt9rWxhgfL8=",
+      "components": [
+        "autocomplete"
+      ]
+    },
+    "src/components/yam3x/autocomplete/index.ts": {
+      "source": "components/autocomplete/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Avag4BkoYjS6f6ik3dz+7PvNsQVh45O48UDhNYS/SNY=",
+      "components": [
+        "autocomplete"
+      ]
+    },
+    "src/components/yam3x/button/button-base.vue": {
+      "source": "components/button/button-base.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-BlxDBHNzA6Mf45W+CCq5x0cE9qxAQ//4I/bzT9YoBUo=",
+      "components": [
+        "button",
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/button/button.variants.ts": {
+      "source": "components/button/button.variants.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-4KdRNlsb6T/5OT25pDFBifuFlJLlBZf2dbTL26hW8gU=",
+      "components": [
+        "button",
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/button/button.vue": {
+      "source": "components/button/button.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-BviJKozCWodQW7y+b4+NOUPsOkjEBBaZmAqjxSn7Zwo=",
+      "components": [
+        "button",
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/button/index.ts": {
+      "source": "components/button/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Kai7xSvQvYQ4lzb+8eKNHPkc+2OJ4WBooVgmq6Dr1RM=",
+      "components": [
+        "button"
+      ]
+    },
+    "src/components/yam3x/button/toggle-button.vue": {
+      "source": "components/button/toggle-button.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-L+Ljauru2/cXMlzt05LbgN2po5xSWsBVpGAJ7AA8TxU=",
+      "components": [
+        "button"
+      ]
+    },
+    "src/components/yam3x/card/card.vue": {
+      "source": "components/card/card.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-Om1s/MgEyxgaHG9C+DThf6z41cWIsDA2x6HZQVjHuZU=",
+      "components": [
+        "card"
+      ]
+    },
+    "src/components/yam3x/card/index.ts": {
+      "source": "components/card/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-XYhXTM8OlSmeGtkspkMulcZlTkWEXQf+pqgMS3DL8fs=",
+      "components": [
+        "card"
+      ]
+    },
+    "src/components/yam3x/checkbox/checkbox-base.vue": {
+      "source": "components/checkbox/checkbox-base.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-v+mc4RYbP0Ja77t3gyPTUI+qlbZjW7RF06/1T158N4c=",
+      "components": [
+        "checkbox",
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/checkbox/checkbox.types.ts": {
+      "source": "components/checkbox/checkbox.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-HocKwjfATnyUuGHM67utmSSrFQ/0x+vwmWCa5wA2TFw=",
+      "components": [
+        "checkbox",
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/checkbox/checkbox.vue": {
+      "source": "components/checkbox/checkbox.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-dHC8i/lACTUkpi+bgsF6s+MLY7ubJeIXw+UvgqVeFGk=",
+      "components": [
+        "checkbox"
+      ]
+    },
+    "src/components/yam3x/checkbox/index.ts": {
+      "source": "components/checkbox/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-dzmo2MUr7vp4wXMVxIjnVkJny76Mu7nmtAf960Kok4U=",
+      "components": [
+        "checkbox"
+      ]
+    },
+    "src/components/yam3x/checkbox/tri-state-checkbox.vue": {
+      "source": "components/checkbox/tri-state-checkbox.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-gbOVksWuHW7CGQqFJqGHyTa4cLJeg1acVykj4qoRkUM=",
+      "components": [
+        "checkbox"
+      ]
+    },
+    "src/components/yam3x/chips/action-chip.vue": {
+      "source": "components/chips/action-chip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-+bEDCaGAFrLWl2r0n6S2181pkEzuthaFOJRCRlVqVpk=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/chips/assist-chip.vue": {
+      "source": "components/chips/assist-chip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-pIp1ubtMmJ81CkuPdWML/QceAoQH67IDmS0AzRBETvQ=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/chips/chip-set.vue": {
+      "source": "components/chips/chip-set.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-3xe2tiZTIn6sebyMWGdZQcoJJIaSf5pzaKa9bF5XuGI=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/chips/chip.styles.css": {
+      "source": "components/chips/chip.styles.css",
+      "version": "0.6.0",
+      "integrity": "sha256-iiQ6hDQ32JNOUkceUQp9fPOiFJkAdpnhYkEqjohkk6Q=",
+      "components": [
+        "chips",
+        "data-table",
+        "select"
+      ]
+    },
+    "src/components/yam3x/chips/chip.vue": {
+      "source": "components/chips/chip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-BCZQZZPaxWz/btxPxF5NLaBvKGVBZMpAk63Jyi2mga4=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/chips/index.ts": {
+      "source": "components/chips/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-rH0mqwq8XDHxCNy9ES6hVBbC1K+GgqmF0PwTwJUPnGA=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/chips/input-chip-set.vue": {
+      "source": "components/chips/input-chip-set.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-MAcfV1mkWc0camO6v69zcuMZHZ7LH/qY8TJr9+Q5AQw=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/chips/input-chip.vue": {
+      "source": "components/chips/input-chip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-xwcRSF4PRvrjIwG/o1tYp1NTvOqJ749Vqj6qEIDnVtg=",
+      "components": [
+        "chips",
+        "data-table",
+        "select"
+      ]
+    },
+    "src/components/yam3x/chips/suggestion-chip.vue": {
+      "source": "components/chips/suggestion-chip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-T++Inu4fdwR8io4yd7+yNvAWOqpgPd/gpui2LfEJliE=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/data-table/data-table-filter.vue": {
+      "source": "components/data-table/data-table-filter.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-mQ/WlKjaOzYvVkYxWJekPv0Dhgmo0/ApDoOeEwPmHPU=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/data-table/data-table.types.ts": {
+      "source": "components/data-table/data-table.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-/CJRgpc3PvAt1/DAhpDUD93X4XMtSvjgy/8ykZTDRdo=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/data-table/data-table.utils.ts": {
+      "source": "components/data-table/data-table.utils.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-/AidywuBuDzIaE4j/tHO0KOYvwo/JqcQeRD3CD8EI2M=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/data-table/data-table.vue": {
+      "source": "components/data-table/data-table.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-UZ3kkahxy+vb+lEQ1kTTAz9TDTTLL/BA19yIZFglKMo=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/data-table/index.ts": {
+      "source": "components/data-table/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-2BGiu3QDNyJ7Ya2QGpng38rmrNWFlp8+j9uNbaCqAmA=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/data-table/use-data-table-sticky.ts": {
+      "source": "components/data-table/use-data-table-sticky.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-KfhzcxDhnPQYBliEmu/kbbaToRwW4QJRPwn6H7dP2aA=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-picker-core.vue": {
+      "source": "components/date-picker/date-picker-core.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-YAPyx8K4fQCfpTW/LhptD+1Sq+FgwBGs0QSrzAEf3is=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-picker-range-fields.vue": {
+      "source": "components/date-picker/date-picker-range-fields.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-BclkwKeqKiadZYTVrkAj63ksY7zViNds+yB6SEXV6EE=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-picker.components.ts": {
+      "source": "components/date-picker/date-picker.components.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-n8KO6GnfWUNiGwBLHdWQe6QjZRv629rPHGK3W1fRWEU=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-picker.css": {
+      "source": "components/date-picker/date-picker.css",
+      "version": "0.6.0",
+      "integrity": "sha256-5OGfuYNH6OVhzNg5XP0ZMVTyQihngO+spxpHROmADXo=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-picker.types.ts": {
+      "source": "components/date-picker/date-picker.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-X9+4IWhj/LnmvhktZY138fDZH76btFJGFLUCBhNwVV8=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-picker.vue": {
+      "source": "components/date-picker/date-picker.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-+RTbfB/sLJ5owvKrRfuOB2fpUvI+EdJJQll9xmvtVwI=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-range-picker.vue": {
+      "source": "components/date-picker/date-range-picker.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-QeIX7mzUS4ZBnTILDLASYN6/z3ehTUP64u4T5rIlcgY=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/date-utils.ts": {
+      "source": "components/date-picker/date-utils.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-mxUGxXq0hw23kNeHwjiYA8gqKyNbDvzSfnMlc/0RSic=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/date-picker/index.ts": {
+      "source": "components/date-picker/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-QDzf+Rs3Z3mZihj+vUjSyL21ckJ0yiOU/sgFjNCU1p0=",
+      "components": [
+        "date-picker"
+      ]
+    },
+    "src/components/yam3x/descriptions/descriptions.types.ts": {
+      "source": "components/descriptions/descriptions.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-bGzpjfOrDOKQj728xVrP3p1avO2rlr/xT1f6rFbv6fo=",
+      "components": [
+        "descriptions"
+      ]
+    },
+    "src/components/yam3x/descriptions/descriptions.vue": {
+      "source": "components/descriptions/descriptions.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-vHkAftYmddkErLxmvrTjn/pG0zIh3YK+wCwgC1GHaJ8=",
+      "components": [
+        "descriptions"
+      ]
+    },
+    "src/components/yam3x/descriptions/index.ts": {
+      "source": "components/descriptions/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-/RNBYxQndMEf98vCipKhLbCu9bOv964c27hL1P89AP8=",
+      "components": [
+        "descriptions"
+      ]
+    },
+    "src/components/yam3x/dialog/dialog.vue": {
+      "source": "components/dialog/dialog.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-fjj8hTk7XwBsS5DiqHprperHv0f5Ui1N0grxVj4ayaM=",
+      "components": [
+        "dialog"
+      ]
+    },
+    "src/components/yam3x/dialog/index.ts": {
+      "source": "components/dialog/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-U6k5zk01bN91KYgVkW4mgbEpuidHtrjudBD3YJs/tlU=",
+      "components": [
+        "dialog"
+      ]
+    },
+    "src/components/yam3x/empty-state/empty-state.vue": {
+      "source": "components/empty-state/empty-state.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-RE19l+WhZ6kT90n6mbDzfpZuvdRvWTS5BWyCeLve7B8=",
+      "components": [
+        "data-table",
+        "empty-state"
+      ]
+    },
+    "src/components/yam3x/empty-state/index.ts": {
+      "source": "components/empty-state/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-j/vmvCYMbCaxXvp6mD939tYMb/7yCU19ludvBdLDoZw=",
+      "components": [
+        "empty-state"
+      ]
+    },
+    "src/components/yam3x/filter-chip-set/filter-chip-set.types.ts": {
+      "source": "components/filter-chip-set/filter-chip-set.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Q/GQXyIOQlfk18EwNpI1F7h2Lg6SpFhn90LaamuEaFc=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/filter-chip-set/filter-chip-set.vue": {
+      "source": "components/filter-chip-set/filter-chip-set.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-SHGcat7ZXV18h5o/ovxouE5GEFH362So4gzK988W4Ik=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/filter-chip/filter-chip.vue": {
+      "source": "components/filter-chip/filter-chip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-3fqHT1lmwftmIS7YJt6jEPQu/KMGBlWfCc76JOqwyG4=",
+      "components": [
+        "chips"
+      ]
+    },
+    "src/components/yam3x/form-field/form-field.vue": {
+      "source": "components/form-field/form-field.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-rgz7rnUJVq814hkeTIW5hN6oq55VzrngO8Pzb6GHkyk=",
+      "components": [
+        "data-table",
+        "form-field"
+      ]
+    },
+    "src/components/yam3x/form-field/index.ts": {
+      "source": "components/form-field/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-GkN0BP4ov9IP3WnpcCjdEjuYx4WzAOLKyRVgGP6Sgng=",
+      "components": [
+        "form-field"
+      ]
+    },
+    "src/components/yam3x/heading/heading.vue": {
+      "source": "components/heading/heading.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-iQWYWCwlYJYXQZtARa9oP/gu32CghFP0lYybaLTDyeE=",
+      "components": [
+        "data-table",
+        "descriptions",
+        "empty-state",
+        "heading",
+        "inline-message"
+      ]
+    },
+    "src/components/yam3x/heading/index.ts": {
+      "source": "components/heading/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-bUU4YMabIxJi3Y8sqSlhSuP2e1gUsJ9s65o68Qz/IME=",
+      "components": [
+        "heading"
+      ]
+    },
+    "src/components/yam3x/icon-button/icon-button-base.vue": {
+      "source": "components/icon-button/icon-button-base.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-tR/TX4oxUkt2GUynb5dZV/yU9XhrObY2DR1Hl4Fx1MM=",
+      "components": [
+        "data-table",
+        "icon-button",
+        "inline-message",
+        "select"
+      ]
+    },
+    "src/components/yam3x/icon-button/icon-button.types.ts": {
+      "source": "components/icon-button/icon-button.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-necg61uT41AMCw/Qy6k/0iKx3/4qWNEzZmMonN4OWm4=",
+      "components": [
+        "data-table",
+        "icon-button",
+        "inline-message",
+        "select"
+      ]
+    },
+    "src/components/yam3x/icon-button/icon-button.vue": {
+      "source": "components/icon-button/icon-button.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-T5hSLXfBH6sQudUuej/vBt/UwfZr3RymfG37t0ddcXw=",
+      "components": [
+        "data-table",
+        "icon-button",
+        "inline-message",
+        "select"
+      ]
+    },
+    "src/components/yam3x/icon-button/icon-toggle-button.vue": {
+      "source": "components/icon-button/icon-toggle-button.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-PXxpXhI9MIv9gWsVb9dkuMY/dtynUKRPwAa15qwICw4=",
+      "components": [
+        "icon-button"
+      ]
+    },
+    "src/components/yam3x/icon-button/index.ts": {
+      "source": "components/icon-button/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-KnblraErF71ZJ1u8Fr4nC8bPx11Ig3HFBza+BYVBDZM=",
+      "components": [
+        "icon-button"
+      ]
+    },
+    "src/components/yam3x/icon/icon-registry.ts": {
+      "source": "components/icon/icon-registry.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-qvVITON8Rl/LUf5gEdGyBIwnxnP/knoO4UtoJGM6iUQ=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "dialog",
+        "empty-state",
+        "icon",
+        "inline-message",
+        "list",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "switch",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/icon/icon.types.ts": {
+      "source": "components/icon/icon.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Yptxw+plC0kMADDr7PNQjA62H01Cd3ttlJC01a+E+Hs=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "dialog",
+        "empty-state",
+        "icon",
+        "inline-message",
+        "list",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "switch",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/icon/icon.vue": {
+      "source": "components/icon/icon.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-1tRq9xxu3W790t9lzEIP88nFqEJcQvqEIo1MG3yHpiQ=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "dialog",
+        "empty-state",
+        "icon",
+        "inline-message",
+        "list",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "switch",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/icon/index.ts": {
+      "source": "components/icon/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-ZCDsXIgb7Cfri4vhteDujNfDog9hpGcXMrIMnH1ItYY=",
+      "components": [
+        "icon"
+      ]
+    },
+    "src/components/yam3x/inline-message/index.ts": {
+      "source": "components/inline-message/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-a1yxXpAeTbzDbUs0EJ9LJ4sFHLy85YQUHduklgIggT8=",
+      "components": [
+        "inline-message"
+      ]
+    },
+    "src/components/yam3x/inline-message/inline-message.vue": {
+      "source": "components/inline-message/inline-message.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-QlsHwjw1qO8R8VdzCQ3iMMo2PRMO6d2lfWD6teWssp8=",
+      "components": [
+        "data-table",
+        "inline-message"
+      ]
+    },
+    "src/components/yam3x/list/action-list.vue": {
+      "source": "components/list/action-list.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-t4npMahLe3UFjmzIikv0+UGrwrtl/CmU0B9Sw1ckL8I=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/expandable-list-item.vue": {
+      "source": "components/list/expandable-list-item.vue",
+      "version": "0.7.0",
+      "integrity": "sha256-vA2BzwBO2KM1zJd37bLNl8UTWH55Zc1lY1Fz9kXeDRI=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/index.ts": {
+      "source": "components/list/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Tb07meQ3klo1UES8A448xR6gXBuGaMlmwq0iw7/Ckn0=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list-action.vue": {
+      "source": "components/list/list-action.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-dRZDdFET8Yiq9Ya0QK+9rG0ITQUXnaRgkYucq17meuY=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list-item-layout.vue": {
+      "source": "components/list/list-item-layout.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-sc7g/srNjHCWu+WF1yO6FleKgr0iJD80yJ4bgxDbIG4=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list-item.vue": {
+      "source": "components/list/list-item.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-MjjcW/q+xeZkbgOljiLSRZGQ+98ppq7nrmNkfmhBitE=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list-option.vue": {
+      "source": "components/list/list-option.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-jN+20oDqV60DBgLTgXmq5AHgyxMarmLtS7X3UZJwiYo=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list.css": {
+      "source": "components/list/list.css",
+      "version": "0.7.0",
+      "integrity": "sha256-fWsbNzRNaNUZekpzbEg5QsNvrSupV39mQ6wCx5xJeu0=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list.types.ts": {
+      "source": "components/list/list.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Nw9miJ4i6LSKWVByU9Ue9aubkg7B09B4bOhiSdTGwew=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/list.vue": {
+      "source": "components/list/list.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-Id4tXCzvu4d5j+6Sq1lN3nC4EQBZ+EBRFPbwNygnOLo=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/list/selection-list.vue": {
+      "source": "components/list/selection-list.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-UnI7mQKYUXHeTBCb97X4iuqZjfeAzsWngNvqJoLBLsE=",
+      "components": [
+        "list"
+      ]
+    },
+    "src/components/yam3x/loading-indicator/index.ts": {
+      "source": "components/loading-indicator/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-ncI0Bkesf4iWKMwoPDv6mCZVy44GXKzm+ukL2Dk/eVM=",
+      "components": [
+        "loading-indicator"
+      ]
+    },
+    "src/components/yam3x/loading-indicator/loading-indicator.vue": {
+      "source": "components/loading-indicator/loading-indicator.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-nItXQp/L5ir8UVd3CoSYoFh+lV5uSiY1RzUs7bNPigQ=",
+      "components": [
+        "loading-indicator"
+      ]
+    },
+    "src/components/yam3x/loading-indicator/loading-shapes.ts": {
+      "source": "components/loading-indicator/loading-shapes.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-+/Zt/8uNnEQ1LXMqS6glaUBXtq17Tuye4n4cCEXboQg=",
+      "components": [
+        "loading-indicator"
+      ]
+    },
+    "src/components/yam3x/localization/context.ts": {
+      "source": "components/localization/context.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-XL8cgyw8JVG1yITL4ii7d2n0JrtzKV7WKi9RFZkPcXY=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/index.ts": {
+      "source": "components/localization/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-62u3Xf0URd+LWX2LoTTo3bVMwu/GG7ytLpsW8/twvPo=",
+      "components": [
+        "localization"
+      ]
+    },
+    "src/components/yam3x/localization/locale-provider.vue": {
+      "source": "components/localization/locale-provider.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-FMt6W7xdDlwPHpjlgBRRKvjp8aljmM+Lp7V5XMwKRuI=",
+      "components": [
+        "localization"
+      ]
+    },
+    "src/components/yam3x/localization/locales/ar.ts": {
+      "source": "components/localization/locales/ar.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Fuy4ugSuLKYTDcjfMKllofDN3ejTMa+h2cAVxsGyncs=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/de.ts": {
+      "source": "components/localization/locales/de.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-elqanEPg7TgwDhyF3h6PwnqgYN8nXED9rGWXnhbxCzg=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/en-US.ts": {
+      "source": "components/localization/locales/en-US.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-LBZ8p34pZ7JJuBIYItxv36ujFD/YtpDFJSdgA7H8jLE=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/es.ts": {
+      "source": "components/localization/locales/es.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-to7LAXsvAm8Yps2bIxFBAoKgF7hiloRhC/zox0vzwq4=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/fr.ts": {
+      "source": "components/localization/locales/fr.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-bu6Kl270Mfll59no+ReiucPagtL8Jj/vf8SKJwe/b38=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/it.ts": {
+      "source": "components/localization/locales/it.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Jn94xfnY7md0WHs+FOdhwSZU5dsHsf1R5ey+Wnx3pGE=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/ja.ts": {
+      "source": "components/localization/locales/ja.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-ckkJCucNFxw85JZ46sOZ2n9SNecgFQkRJoGhmsIq8uQ=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/ko.ts": {
+      "source": "components/localization/locales/ko.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-UaTDsumbM2WC+M98B89he9ee1/aU9EDGUR3ur9AY1rM=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/pt.ts": {
+      "source": "components/localization/locales/pt.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-bN2Sx/h0ZVKng8CuzRsKsKdEwwZdr6HGHnYSWJME+zY=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/ru.ts": {
+      "source": "components/localization/locales/ru.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-kDfnUFzTu7J7nnE9W9erwVE+l6ck5IQzbFn6dqjoGJY=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/locales/zh-CN.ts": {
+      "source": "components/localization/locales/zh-CN.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-2Uhs4I51HCbwe3lbE5jYSv5W//4sXkNrivCp90Wuyxc=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/localization/messages.types.ts": {
+      "source": "components/localization/messages.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-gYWDruOPclgMLw2nwwWUjufhKKUqUQJtCePMVqZ4hvU=",
+      "components": [
+        "autocomplete",
+        "chips",
+        "data-table",
+        "date-picker",
+        "descriptions",
+        "dialog",
+        "form-field",
+        "inline-message",
+        "list",
+        "localization",
+        "menu",
+        "navigation-rail",
+        "option",
+        "select",
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/menu/index.ts": {
+      "source": "components/menu/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-BS5j+d8CKOtUyDnEvgxDJrgfhkcBvpSZenKJXusq70w=",
+      "components": [
+        "menu"
+      ]
+    },
+    "src/components/yam3x/menu/menu-panel.vue": {
+      "source": "components/menu/menu-panel.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-ZT1MsczMAXDKJDQsDHYr3ZuP2vDeTknlPliAObAs/sY=",
+      "components": [
+        "data-table",
+        "menu"
+      ]
+    },
+    "src/components/yam3x/menu/menu.types.ts": {
+      "source": "components/menu/menu.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-SYJczT/eErostSChrGPztP/x4uauFY0YJ5UeT7QrU40=",
+      "components": [
+        "data-table",
+        "menu"
+      ]
+    },
+    "src/components/yam3x/menu/menu.vue": {
+      "source": "components/menu/menu.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-GwwVmgq5cl60rQcudHY+mY6vD9THJoblfcELi0zVpzQ=",
+      "components": [
+        "data-table",
+        "menu"
+      ]
+    },
+    "src/components/yam3x/navigation-bar/index.ts": {
+      "source": "components/navigation-bar/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-7HLPVwle8GPI/4OwO5LjLawQ1LYG28YWlVoW79Iw2Jo=",
+      "components": [
+        "navigation-bar"
+      ]
+    },
+    "src/components/yam3x/navigation-bar/navigation-bar-item.vue": {
+      "source": "components/navigation-bar/navigation-bar-item.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-Rpcz6JLphNqdT0F8wUmRnH12O6HwWmz4uybP+x7DU/w=",
+      "components": [
+        "navigation-bar"
+      ]
+    },
+    "src/components/yam3x/navigation-bar/navigation-bar.types.ts": {
+      "source": "components/navigation-bar/navigation-bar.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-slK69C9Q3xfO+eIZxLtUEhVa+Lv0884DvAQJQcObBxI=",
+      "components": [
+        "navigation-bar"
+      ]
+    },
+    "src/components/yam3x/navigation-bar/navigation-bar.vue": {
+      "source": "components/navigation-bar/navigation-bar.vue",
+      "version": "0.7.0",
+      "integrity": "sha256-B5h+dCKtxE+pr9yhaW3hNxRJwT524+3GSez/g99purQ=",
+      "components": [
+        "navigation-bar"
+      ]
+    },
+    "src/components/yam3x/navigation-rail/index.ts": {
+      "source": "components/navigation-rail/index.ts",
+      "version": "0.7.0",
+      "integrity": "sha256-lo3IK7JVbcpotH25OlNh/YIDAcVFtpGzXLGRg3zSyEY=",
+      "components": [
+        "navigation-rail"
+      ]
+    },
+    "src/components/yam3x/navigation-rail/navigation-rail-link.vue": {
+      "source": "components/navigation-rail/navigation-rail-link.vue",
+      "version": "0.7.0",
+      "integrity": "sha256-Kr5H7/KwiKjNeW/RWJb83BQdYxvGsHpNs2SMams543k=",
+      "components": [
+        "navigation-rail"
+      ]
+    },
+    "src/components/yam3x/navigation-rail/navigation-rail.types.ts": {
+      "source": "components/navigation-rail/navigation-rail.types.ts",
+      "version": "0.7.0",
+      "integrity": "sha256-ijsTYcLjISgpvvVl4cVgv2UzWqDg7dqMSpsNQLeJQwM=",
+      "components": [
+        "navigation-rail"
+      ]
+    },
+    "src/components/yam3x/navigation-rail/navigation-rail.vue": {
+      "source": "components/navigation-rail/navigation-rail.vue",
+      "version": "0.7.0",
+      "integrity": "sha256-G0yGiLAQDfzKI1M67bp12UUOC/RFq1PeihAqzEvr74M=",
+      "components": [
+        "navigation-rail"
+      ]
+    },
+    "src/components/yam3x/option/index.ts": {
+      "source": "components/option/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-UI+hSgcv2+m+Xk4ZeKTGqrt/FHFjG7/wNkDviVwx2p0=",
+      "components": [
+        "option"
+      ]
+    },
+    "src/components/yam3x/option/option-group.vue": {
+      "source": "components/option/option-group.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-FirJD4YACshSIrG6ftGS8RrLW1agn445g9d7N2UilCI=",
+      "components": [
+        "option"
+      ]
+    },
+    "src/components/yam3x/option/option-panel.vue": {
+      "source": "components/option/option-panel.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-QVSrN+X0kdSwkxqvIi+d8rYptKTFZTDq80JlIkYvzo0=",
+      "components": [
+        "data-table",
+        "option",
+        "select"
+      ]
+    },
+    "src/components/yam3x/option/option.types.ts": {
+      "source": "components/option/option.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-a1i1KwU4fDC8vz+DaqtCRHw6sSU5RmDp2GFG/AkdhDM=",
+      "components": [
+        "data-table",
+        "option",
+        "select"
+      ]
+    },
+    "src/components/yam3x/option/option.vue": {
+      "source": "components/option/option.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-daPYvppE1RLtCBeQUBBfzDu64xyJ5vWbutPmWG26/Jw=",
+      "components": [
+        "data-table",
+        "option",
+        "select"
+      ]
+    },
+    "src/components/yam3x/pagination/pagination.types.ts": {
+      "source": "components/pagination/pagination.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-l4B+Sybygnx/eR+CgCRGhGWX+8al9miPPVi7+0KJ3XA=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/pagination/pagination.utils.ts": {
+      "source": "components/pagination/pagination.utils.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-CnC15Q1eLnQNVdQn/9fkAok+foxNk0I4BmEfqqUM5OQ=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/pagination/pagination.vue": {
+      "source": "components/pagination/pagination.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-noGi1ZGNJCiHTcJKry0cT5jC0+qiIRofJDYiHqt+jQQ=",
+      "components": [
+        "data-table"
+      ]
+    },
+    "src/components/yam3x/progress-indicator/circular-progress-indicator.vue": {
+      "source": "components/progress-indicator/circular-progress-indicator.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-01BUI2at27lsnEqxOEErzL5R4uA1DeEpW9qnC7Y/6Tw=",
+      "components": [
+        "progress-indicator"
+      ]
+    },
+    "src/components/yam3x/progress-indicator/index.ts": {
+      "source": "components/progress-indicator/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-O/6DqFdAWf7Q/i+Tn/LMMJNhnmDvthZqcZ08HhIJEY4=",
+      "components": [
+        "progress-indicator"
+      ]
+    },
+    "src/components/yam3x/progress-indicator/linear-progress-indicator.vue": {
+      "source": "components/progress-indicator/linear-progress-indicator.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-FL5EjFbX2QaVcN1motzMYPmBTAJbjNDLuJTTdOzK5Ns=",
+      "components": [
+        "data-table",
+        "progress-indicator"
+      ]
+    },
+    "src/components/yam3x/progress-indicator/progress-utils.ts": {
+      "source": "components/progress-indicator/progress-utils.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-uL4dnEIa/BJ20E60QQ4GgyH5v6MZ5Zrsy1v7hjH3ARM=",
+      "components": [
+        "data-table",
+        "progress-indicator"
+      ]
+    },
+    "src/components/yam3x/radio-group/index.ts": {
+      "source": "components/radio-group/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-viBMReknjvUsbTdhPFMRFXxxqmSJkhiuolYYcaNXrcA=",
+      "components": [
+        "radio-group"
+      ]
+    },
+    "src/components/yam3x/radio-group/radio-button.vue": {
+      "source": "components/radio-group/radio-button.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-XTC5TR/NCgazdKkYRNqWoEIVLcWhpJQMnn/FOibhhGA=",
+      "components": [
+        "radio-group"
+      ]
+    },
+    "src/components/yam3x/radio-group/radio-group.types.ts": {
+      "source": "components/radio-group/radio-group.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Vxo5llOtE6bqPIjlWGqmVi+R3lZChTcJatxbYJud7Cs=",
+      "components": [
+        "radio-group"
+      ]
+    },
+    "src/components/yam3x/radio-group/radio-group.vue": {
+      "source": "components/radio-group/radio-group.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-aCpwa97zsRB4RISbq6yCdf4/5sBADJYgdntpiFeFGX8=",
+      "components": [
+        "radio-group"
+      ]
+    },
+    "src/components/yam3x/select/index.ts": {
+      "source": "components/select/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-3EyFROhWzZs4dlEA82uKgOOCenvnCp0fsudiiuG0j+E=",
+      "components": [
+        "select"
+      ]
+    },
+    "src/components/yam3x/select/select.types.ts": {
+      "source": "components/select/select.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-X4D8Oacdmg2e4TiE5Pa8xTxAxUjn6DEPY9ParieH354=",
+      "components": [
+        "data-table",
+        "select"
+      ]
+    },
+    "src/components/yam3x/select/select.vue": {
+      "source": "components/select/select.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-KpwVBv8bxJWzy6WmxfPKikR8/i1XpNzTBbGdenxMErU=",
+      "components": [
+        "data-table",
+        "select"
+      ]
+    },
+    "src/components/yam3x/split-pane/index.ts": {
+      "source": "components/split-pane/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-T4FvEiXNhPxaLic+XArwLMxUg4IjYChtjV97SGxDkEo=",
+      "components": [
+        "split-pane"
+      ]
+    },
+    "src/components/yam3x/split-pane/split-pane.types.ts": {
+      "source": "components/split-pane/split-pane.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-suoYQmVlAuIizco0GdLp7/psPUZzZHvgng4BTHoYv7M=",
+      "components": [
+        "split-pane"
+      ]
+    },
+    "src/components/yam3x/split-pane/split-pane.vue": {
+      "source": "components/split-pane/split-pane.vue",
+      "version": "0.7.0",
+      "integrity": "sha256-nb21rsQKZjokOrib70qsS+hWd1bSNDbexCgjUzc1TSw=",
+      "components": [
+        "split-pane"
+      ]
+    },
+    "src/components/yam3x/switch/index.ts": {
+      "source": "components/switch/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-g7MvWk6sI0cJcLmcu0LXoTyn5Ye96B2K3E86Z4yCB6I=",
+      "components": [
+        "switch"
+      ]
+    },
+    "src/components/yam3x/switch/switch.vue": {
+      "source": "components/switch/switch.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-10+YUJQ8pMBcfhI4J99BRdP7B/kbQOyOXzfR6gSsZ9E=",
+      "components": [
+        "switch"
+      ]
+    },
+    "src/components/yam3x/tabs/index.ts": {
+      "source": "components/tabs/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-P6JBG4xrhuNSI25EpFZCS/T8IiJnmqj4dVDoPQPrBeU=",
+      "components": [
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/tabs/tabs.types.ts": {
+      "source": "components/tabs/tabs.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Ou18yKdn4m813SujLHXhjerA14zKBRpf6uB7C4tR5Jo=",
+      "components": [
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/tabs/tabs.vue": {
+      "source": "components/tabs/tabs.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-VnWteIdBSqKXSOi9D+7zjJ9ezfTuowlxoSuY88Lv/bc=",
+      "components": [
+        "tabs"
+      ]
+    },
+    "src/components/yam3x/toolbar/index.ts": {
+      "source": "components/toolbar/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-7IuST9QHjDzRbq/G+YvJOTcmjQj/VwvYubuJnJ3CEuM=",
+      "components": [
+        "toolbar"
+      ]
+    },
+    "src/components/yam3x/toolbar/toolbar.vue": {
+      "source": "components/toolbar/toolbar.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-XmAkYmxIuc7QIaVDVHh6EO1ld61t5Gn29vgMzA4liAc=",
+      "components": [
+        "toolbar"
+      ]
+    },
+    "src/components/yam3x/tooltip/index.ts": {
+      "source": "components/tooltip/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-rQ0SJ4i08P+mKjwMvs+t7T51xrZmSdpCLYT+JywfN+E=",
+      "components": [
+        "tooltip"
+      ]
+    },
+    "src/components/yam3x/tooltip/rich-tooltip-action.vue": {
+      "source": "components/tooltip/rich-tooltip-action.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-9FP9vEzwzseXbr24OgI71RR2JeG2eBcIQUyHFKC36pQ=",
+      "components": [
+        "tooltip"
+      ]
+    },
+    "src/components/yam3x/tooltip/rich-tooltip.vue": {
+      "source": "components/tooltip/rich-tooltip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-62blCNg6ViVJwgZ8C/KFT9pxxngC7n6/2qpbRQ/43AI=",
+      "components": [
+        "tooltip"
+      ]
+    },
+    "src/components/yam3x/tooltip/tooltip-controller.ts": {
+      "source": "components/tooltip/tooltip-controller.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-IM5/A4f4qRHcyksOYBR9dNLrnGv4AY2Bl4UvDBffQQs=",
+      "components": [
+        "data-table",
+        "inline-message",
+        "tooltip"
+      ]
+    },
+    "src/components/yam3x/tooltip/tooltip.types.ts": {
+      "source": "components/tooltip/tooltip.types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-wYabE81QE9y1/niCjvIilZYLPoUf7iyhB634qvevp1I=",
+      "components": [
+        "data-table",
+        "inline-message",
+        "tooltip"
+      ]
+    },
+    "src/components/yam3x/tooltip/tooltip.vue": {
+      "source": "components/tooltip/tooltip.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-ByDfRuyTvZNWqYDarG+tJ0Cmq+6Y0QwYDBQyznUUmCM=",
+      "components": [
+        "data-table",
+        "inline-message",
+        "tooltip"
+      ]
+    },
+    "src/lib/yam3x/gestures/binding.ts": {
+      "source": "foundations/gestures/binding.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-xhk64AwZ9klduCVt+NY93hD95USidrmM3/6f/jnkxeo=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/index.ts": {
+      "source": "foundations/gestures/index.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-o20MrkXdsm2FF56SB2oSNpxAwD5FlAGO4ufGsADOxfE=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/input.ts": {
+      "source": "foundations/gestures/input.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-8nZI2EjWLtnkPw83Ear0FbZYSGN9K9mlWLac2bZKNoA=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/long-press.ts": {
+      "source": "foundations/gestures/long-press.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-4wDCopkbpwWwY+4gQyRlpd4p9rkVupKxjUuVAYhwe6g=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/multi-pointer.ts": {
+      "source": "foundations/gestures/multi-pointer.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-yWEwnivtf+PB2xwdHn3r+9By4CgC/cdsZV25sHv+OpY=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/pan.ts": {
+      "source": "foundations/gestures/pan.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-kxmP9tJIz4DVDqBslRbSQ8nQAIplepsiPtCidUr3Tio=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/phase.ts": {
+      "source": "foundations/gestures/phase.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-9iVEIQdZYBzhNFmMI6Siqy/IUYZMFGXGuoQY02BpRRQ=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/pointer-tracker.ts": {
+      "source": "foundations/gestures/pointer-tracker.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-xLpvXzT9oHlZ5jFESlW1VqZiKo9o6/7q7JoSBR9pxO0=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/recognizer.ts": {
+      "source": "foundations/gestures/recognizer.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-sFzo7k1rA02KkZxypltGowAlUTfCn4osro43QQ7gT9o=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/repeat.ts": {
+      "source": "foundations/gestures/repeat.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-O77wMWUfN5xhhP1cMPn4H625bOv91XU9I3iPTchi9BQ=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/resolver.ts": {
+      "source": "foundations/gestures/resolver.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-OBY6v84jwMkypd3EHSftcRmm/YDA2ZPS19d0Gr58fw0=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/rotate.ts": {
+      "source": "foundations/gestures/rotate.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-korEtdpT23bsjcVut6SScxKdn0GqrfXkr3glSyakoAA=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/scale.ts": {
+      "source": "foundations/gestures/scale.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-t+wIwhM7l+09RWvxnKwBE2/OwR29AntoMLmM4TZ/o+s=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/sequence.ts": {
+      "source": "foundations/gestures/sequence.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Co2lOPnVDYAeTtPTZ4mOijiGtpfRFUuBALqT2GnTYi0=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/swipe.ts": {
+      "source": "foundations/gestures/swipe.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-cLByhyMP6j8sHhBwe3tplZ2tvdHauxE5mkp6uLtz+HU=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/tap.ts": {
+      "source": "foundations/gestures/tap.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-1lOHGFogoSdAgydxPbtasfFqGyMWbSFV9yClkkAAaRk=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/transform.ts": {
+      "source": "foundations/gestures/transform.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-yG0+za1djxhMu/2jRyAi6kgyFS/fhjosvg6hv22NcMw=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/types.ts": {
+      "source": "foundations/gestures/types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-UdjtTcZRNgvuS7lHm1MkCEZBsDTEBgRAJDSdQMvwXu8=",
+      "core": true
+    },
+    "src/lib/yam3x/gestures/vue.ts": {
+      "source": "foundations/gestures/vue.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-BfAu5brnRj7t37Om5ATw6JxPfXCEMF7dG27yWFciqQs=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/apply.ts": {
+      "source": "foundations/theme/apply.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Zl5UWj3GKbungoJ5wAkt/FiKKR19G34XOHYbMraTj3Q=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/controller.ts": {
+      "source": "foundations/theme/controller.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Nh6C/NXWXORfMJDOCJWxzTp4/qUQpT7KkktbWNnY5j4=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/generate-core.d.mts": {
+      "source": "foundations/theme/generate-core.d.mts",
+      "version": "0.6.0",
+      "integrity": "sha256-sRNly5oQHFgdic1QV/MIcpdrfxDiEkd4fhJqXZiEANQ=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/generate-core.mjs": {
+      "source": "foundations/theme/generate-core.mjs",
+      "version": "0.6.0",
+      "integrity": "sha256-pwonHiWalK3sIT50toq7yTxKaS4uSIVtYhQ6othwT7k=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/generate.ts": {
+      "source": "foundations/theme/generate.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-Ux6TlxuOaUTHLe0L3Hd47+bWjC7x72t9BAJAbTkHTqw=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/image.ts": {
+      "source": "foundations/theme/image.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-oWFhNB3tQGwyqjxTez7aWP+GXrV1jpj3o32PF5+nKrg=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/theme-preview-icon.vue": {
+      "source": "foundations/theme/theme-preview-icon.vue",
+      "version": "0.6.0",
+      "integrity": "sha256-PMfoOENPi2aLASpN4yIGFlwO+nbg9co8mpMubQEbt0M=",
+      "core": true
+    },
+    "src/lib/yam3x/theme/types.ts": {
+      "source": "foundations/theme/types.ts",
+      "version": "0.6.0",
+      "integrity": "sha256-YfSB753PzZahELTCcpFNAYhFTPzt99gK8gcd3wvysfk=",
+      "core": true
+    },
+    "src/lib/yam3x/tokens/foundation-tokens.d.mts": {
+      "source": "foundations/tokens/foundation-tokens.d.mts",
+      "version": "0.6.0",
+      "integrity": "sha256-JfoS83meaWX7ub1c/69Q6vf6cGFqtQj0nhAtOpEdvl4=",
+      "core": true
+    },
+    "src/lib/yam3x/tokens/foundation-tokens.mjs": {
+      "source": "foundations/tokens/foundation-tokens.mjs",
+      "version": "0.6.0",
+      "integrity": "sha256-GsF004W9xHjpMJHSJ552m3WNORipV6VqEpbCiksarpk=",
+      "core": true
+    },
+    "src/styles/yam3x-base.css": {
+      "source": "foundations/styles/base.css",
+      "version": "0.6.0",
+      "integrity": "sha256-AgOtzAbXRg5r06SkfAy516wTTmYxcHRjiXA/VChsPZk=",
+      "core": true
+    },
+    "src/styles/yam3x-pointer.css": {
+      "source": "foundations/styles/pointer.css",
+      "version": "0.6.0",
+      "integrity": "sha256-pfaS2jvpTrv0RVKbIAuO9VYN3e2vw1aD44AAz5hOkuc=",
+      "core": true
+    },
+    "src/styles/yam3x-tokens.css": {
+      "source": "foundations/styles/tokens.css",
+      "version": "0.6.0",
+      "integrity": "sha256-nNkrO+D8rouEnUeRzWDOOhrLg+kceH36YwgkxNKStPI=",
+      "core": true
+    },
+    "src/yam3x.css": {
+      "source": "foundations/entry.css",
+      "version": "0.6.0",
+      "integrity": "sha256-RzQrhaY2I/5xc8ZwqtmeBYXxqEDLxNY3AvqqppwUUxU=",
+      "core": true
+    }
+  }
+}

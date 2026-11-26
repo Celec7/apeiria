@@ -1,0 +1,201 @@
+[project]
+name = "apeiria_bot"
+version = "0.1.0"
+description = "A NoneBot application with extension management and a web interface"
+readme = "README.md"
+authors = [{ name = "iscccc", email = "me@iscccc.cc" }]
+license = { text = "MIT" }
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "nonebot2[fastapi,httpx,websockets]>=2.5.0,<2.6",
+    "click>=8.1.8,<9",
+    "sqlalchemy[asyncio]>=2.1,<3",
+    "aiosqlite>=0.22,<1",
+    "alembic>=1.20,<2",
+    "pyyaml>=6.0.4,<7",
+    "pydantic>=2.14,<3",
+    "watchfiles>=1.2.0,<2",
+    "nonebot-plugin-alconna>=0.62.1,<1",
+    "nonebot-plugin-uninfo>=0.11,<1",
+    "nonebot-plugin-localstore>=0.7,<1",
+    "packaging>=24,<27",
+    "pillow>=13,<14",
+    "cryptography>=48,<49",
+    "openai>=3,<4",
+    "anthropic>=2,<3",
+    "rjieba>=0.2.2,<1",
+]
+
+[project.optional-dependencies]
+local-embedding = ["fastembed>=0.9.1,<1", "numpy>=2,<3"]
+retrieval-vectors = ["sqlite-vec>=0.1.9,<1"]
+
+[project.urls]
+Repository = "https://github.com/Celec7/apeiria_bot"
+
+[project.scripts]
+apeiria = "apeiria.cli.main:main"
+
+[project.entry-points."n-p-alc.uniseg.adapters"]
+webchat = "apeiria.webchat.uniseg:Loader"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+exclude = ["/docs/agents/", "/.agents/"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["apeiria"]
+
+[dependency-groups]
+compat = [
+    "nonebot-adapter-discord>=1.1.10",
+    "nonebot-adapter-feishu>=2.7.2",
+    "nonebot-adapter-milky>=1.3.0",
+    "nonebot-adapter-qq>=1.7.3",
+]
+dev = [
+    { include-group = "compat" },
+    "fastembed>=0.9.1,<1",
+    "numpy>=2,<3",
+    "sqlite-vec>=0.1.9,<1",
+    "ruff>=0.17.5,<1",
+    "pre-commit>=4.0.0,<5",
+    "pytest>=8.0,<10",
+    "pytest-asyncio>=1.4.0,<2",
+    "pytest-cov>=5.0,<8",
+    "ty>=0.0.104,<1",
+    "nonebot-adapter-onebot>=2.4.6",
+    "nonebot-adapter-satori>=1.3",
+    "pytest-xdist>=3.8.0",
+]
+
+[tool.ty.environment]
+python-version = "3.14"
+
+[tool.ty.src]
+exclude = ["tests/"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.format]
+line-ending = "lf"
+
+[tool.ruff.lint]
+select = [
+    "F",     # Pyflakes
+    "W505",  # doc-line-too-long
+    "W605",  # invalid-escape-sequence
+    "E",     # pycodestyle errors
+    "I001",  # unsorted-imports
+    "C90",   # mccabe
+    "D",     # pydocstyle (Google convention)
+    "N",     # pep8-naming
+    "PL",    # pylint
+    "UP",    # pyupgrade
+    "YTT",   # flake8-2020
+    "ANN",   # flake8-annotations
+    "ASYNC", # flake8-async
+    "BLE",   # flake8-blind-except
+    "FBT",   # flake8-boolean-trap
+    "B",     # flake8-bugbear
+    "A",     # flake8-builtins
+    "COM",   # flake8-commas
+    "C4",    # flake8-comprehensions
+    "DTZ",   # flake8-datetimez
+    "T10",   # flake8-debugger
+    "ICN",   # flake8-import-conventions
+    "PIE",   # flake8-pie
+    "T20",   # flake8-print
+    "RSE",   # flake8-raise
+    "RET",   # flake8-return
+    "SIM",   # flake8-simplify
+    "SLOT",  # flake8-slots
+    "TID252",  # relative-imports
+    "TC",    # flake8-type-checking
+    "ARG",   # flake8-unused-arguments
+    "PTH",   # flake8-use-pathlib
+    "FAST", # FastAPI
+    "PERF", # Perflint
+    "PGH",  # pygrep-hooks
+    "FURB", # refurb
+    "TRY",  # tryceratops
+    "RUF",  # Ruff-specific rules
+]
+ignore = [
+    "E402",  # module-import-not-at-top-of-file
+    "B008",  # function-call-in-default-argument
+    "ANN202",  # missing-return-type-private-function
+    "ANN401",  # Any is explicit at SDK and JSON boundaries
+    "TC001",  # annotations are evaluated by Pydantic/FastAPI at runtime
+    "TC002",
+    "COM812",  # missing-trailing-comma
+    "PLC0415", # lazy imports are budgeted by scripts/check_lazy_imports.py
+    "ASYNC240",  # Path operations in FastAPI endpoints
+    "TC003",  # runtime stdlib imports (Path/Callable); not typing-only
+]
+allowed-confusables = [
+    "，",
+    "。",
+    "“",
+    "”",
+    "：",
+    "；",
+    "？",
+    "！",
+    "【",
+    "】",
+    "《",
+    "》",
+    "…",
+    "—",
+    "（",
+    "）",
+    "、",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ANN001", "PLR2004", "D", "PLC0414"]
+"apeiria/db/migrations/versions/*" = ["ANN001", "ANN201", "ANN202", "D"]
+"apeiria/db/migrations/*" = ["D"]
+
+[tool.ruff.lint.pyupgrade]
+keep-runtime-typing = true
+
+[tool.ruff.lint.pylint]
+max-args = 8
+max-positional-args = 8
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = [
+  "-n",
+  "auto",
+  "--dist",
+  "loadfile",
+]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+  "integration: exercises an in-process database, ASGI app, or model stub",
+  "e2e: starts a native app process or a standalone interpreter",
+  "slow: starts external processes or performs real Git, uv, or network work",
+]
+norecursedirs = [".venv", ".apeiria", "data"]
+
+[tool.coverage.run]
+branch = true
+source = ["apeiria"]
+relative_files = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

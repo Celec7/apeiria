@@ -1,0 +1,119 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Python style and types
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          enable-cache: true
+          python-version: "3.14"
+      - name: Install Python dependencies
+        run: uv sync --locked
+      - name: Check Python style and types
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run ty check
+          uv run python scripts/check_lazy_imports.py
+          uv run python scripts/check_architecture.py
+          uv run python scripts/check_docs.py
+      - name: Check typed tool declaration examples
+        run: |
+          uv run ty check -c 'src.exclude = []' tests/typecheck/tool_api_positive.py
+          if uv run ty check -c 'src.exclude = []' tests/typecheck/tool_api_negative.py; then
+            echo "negative type example unexpectedly passed" >&2
+            exit 1
+          fi
+
+  python-full:
+    name: Full Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          enable-cache: true
+          python-version: "3.14"
+      - name: Install Python dependencies
+        run: uv sync --locked
+      - name: Run tests with coverage
+        run: >-
+          uv run pytest
+          --cov=apeiria
+          --cov-branch
+          --cov-report=term-missing
+          --cov-report=xml:coverage.xml
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: python-coverage
+          path: coverage.xml
+          if-no-files-found: ignore
+
+  adapters:
+    name: Native Adapter message contracts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          enable-cache: true
+          python-version: "3.14"
+      - name: Install optional Adapter SDKs
+        run: uv sync --locked --group compat
+      - name: Check message compatibility without platform accounts
+        run: uv run --group compat pytest -o addopts='' tests/compat/check_*.py
+      - name: Check native command dispatch in an isolated process
+        run: uv run --group compat python tests/compat/check_command_dispatch.py
+      - name: Check sudo across native adapters in an isolated process
+        run: uv run --group compat python tests/compat/check_sudo.py
+      - name: Check Help tools in an isolated process
+        run: uv run --group compat python tests/compat/check_help_plugin_tools.py
+
+  webui:
+    name: Web UI tests and checks
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: webui
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: webui/package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: webui/pnpm-lock.yaml
+      - name: Install frontend dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Check UI contracts
+        run: |
+          pnpm check:ui
+          pnpm check:breakpoints
+          pnpm check:imports
+      - name: Run frontend tests
+        run: pnpm test
+      - name: Check frontend build and lint
+        run: |
+          pnpm lint
+          pnpm build
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Run design end-to-end checks
+        run: pnpm test:e2e

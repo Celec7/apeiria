@@ -1,0 +1,36 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: uv run --no-sync ruff check --fix
+        language: system
+        types_or: [python, pyi]
+      - id: ruff-format
+        name: ruff format
+        entry: uv run --no-sync ruff format
+        language: system
+        types_or: [python, pyi]
+      - id: ty
+        name: ty type check
+        entry: uv run --no-sync ty check --project . --python .venv --no-progress
+        language: system
+        pass_filenames: false
+      - id: lazy-imports
+        name: lazy import budgets
+        entry: uv run --no-sync python scripts/check_lazy_imports.py
+        language: system
+        pass_filenames: false
+        files: \.py$
+      - id: architecture
+        name: architecture checks
+        entry: uv run --no-sync python scripts/check_architecture.py
+        language: system
+        pass_filenames: false
+        files: ^(apeiria|scripts)/.*\.py$
+      - id: docs
+        name: documentation links and map
+        entry: uv run --no-sync python scripts/check_docs.py
+        language: system
+        pass_filenames: false
+        files: '(\.md$|webui/src/app/(navigation|router)\.ts$)'
